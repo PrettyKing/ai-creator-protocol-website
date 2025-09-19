@@ -168,7 +168,8 @@ export default function ModelViewer({
           // 调整相机以适应模型
           const cameraDistance = Math.max(3, targetSize * 2);
           camera.radius = cameraDistance;
-          camera.setTarget(Vector3.Zero());
+          // camera.setTarget(Vector3.Zero());
+          camera.setTarget(new Vector3(0, size.y * scaleFactor * 0.3, 0));
 
           console.log("模型处理完成，中心点:", center, "大小:", size, "缩放:", scaleFactor);
 
