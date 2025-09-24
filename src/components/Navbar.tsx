@@ -16,7 +16,7 @@ const Navbar: React.FC = () => {
 
           {/* Desktop menu */}
           <div className="hidden md:flex items-center space-x-8">
-            <a href="https://app.faithcal.com" target="_blank" rel="noopener noreferrer" className="btn-primary">LUNCH APP</a>
+            <a href="https://ai-creator-protocol.vercel.app" rel="noopener noreferrer" className="btn-primary">LUNCH APP</a>
           </div>
 
           {/* Mobile menu button */}
